@@ -104,7 +104,7 @@ export default function Hero() {
       <div className="hero-content">
         <div className="status-bar">
           <span className="status-dot" />
-          <span>SYSTEM.EXE — PORTFOLIO v2025</span>
+          <span>SYSTEM.EXE — PORTFOLIO v2026</span>
           <span className="status-online">● ONLINE</span>
         </div>
 
