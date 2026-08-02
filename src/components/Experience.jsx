@@ -3,15 +3,16 @@ import { useEffect, useRef, useState } from 'react'
 const JOBS = [
   {
     company:  'VMock',
-    role:     'Software Developer',
+    role:     'Software Developer (Full-Stack)',
     period:   'June 2025 — Present',
     location: 'Gurugram, India',
     active:   true,
     bullets: [
-      'Engineered RESTful backend services for a production Resume Builder platform — MySQL schemas, Elasticsearch indexing, and third-party API integrations across a multi-service architecture.',
-      'Architected and shipped a full-stack multi-template Resume Builder from scratch supporting 10+ languages, customizable sections, and autofix functionality; Redux state management reduced state-related bugs by 60%.',
-      'Developed 3 internal admin configuration panels and led frontend migration from Bootstrap 3 → 5, cutting manual processing time by 70% and improving page load performance.',
-      'Automated structured JSON output via LangGraph-orchestrated LLM pipelines, eliminating 75% of manual effort and reducing data processing time by 90% across 5+ workflow types.',
+      'Developed an AI multi-agent system for resume editing on Google ADK, routing a root agent to 7 specialist sub-agents on GPT-5.1/mini via LiteLLM for resume mutation, JD optimization, and scoring over FastAPI WebSockets.',
+      'Architected an AI career-coaching backend on LangGraph, FastAPI, and GPT-4.1 where an LLM planner dynamically selects and orchestrates 16 specialized coaching agents and streams responses over WebSockets, with PostgreSQL-checkpointed state enabling fully resumable, human-in-the-loop conversations.',
+      'Reduced manual effort by ~75% and processing time by ~90% across 50+ config workflows with LangGraph and FastAPI pipelines that auto-generate structured JSON configs from natural-language input via parallel LLM calls.',
+      'Designed the REST backend and microservices for a production Resume Builder, including a parsing layer normalizing uploaded resumes into structured JSON at 90%+ field accuracy, backed by MySQL, Elasticsearch, and S3.',
+      'Shipped the Resume Builder UI in 10+ languages with customizable sections and autofix on Redux, delivered cover letter generation end to end, and led the Bootstrap 3 to 5 migration, cutting page load ~20%.',
     ],
   },
   {
@@ -32,8 +33,8 @@ const JOBS = [
     location: 'Bangalore, India',
     active:   false,
     bullets: [
-      'Designed and delivered 3 core rider operations features — Admin Panel Calling, Rider Impersonation Prevention, slot selection — improving operational efficiency by 20% and eliminating fraudulent activity.',
-      'Delivered scalable REST APIs with MySQL integrations, third-party service connections, and automated cron jobs for background processing, reducing manual operations by 30%.',
+      'Cut rider fraud by 20% by integrating a third-party face-verification SDK that re-verifies riders by ride state, using DB flags to block impersonation and stop unwarranted cash payouts.',
+      'Replaced fixed delivery windows with payment-tied slot scheduling, wrote Golang cron jobs syncing rider assignments, slot availability, and inventory across MySQL, lifting slot efficiency 10%, plus an ops calling panel.',
     ],
   },
 ]

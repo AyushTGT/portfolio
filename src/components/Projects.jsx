@@ -3,16 +3,26 @@ import { useEffect, useRef, useState } from 'react'
 const PROJECTS = [
   {
     num:   '01',
-    title: 'Fault-Tolerant Distributed Task Queue',
-    stack: ['Python', 'FastAPI', 'Apache Kafka', 'Redis', 'Docker', 'Prometheus', 'Grafana'],
+    title: 'Autonomous Financial Advisor Agent',
+    stack: ['Python', 'LLaMA 3.3 70B (Groq)', 'LangGraph', 'ChromaDB', 'Langfuse'],
     bullets: [
-      'Architected a production-grade scalable task queue supporting at-least-once delivery across 2 concurrent worker replicas consuming from 3 Kafka topics (6 partitions), with configurable retry policies, full-jitter exponential backoff, and automatic DLQ routing.',
-      'Engineered atomic Redis Lua state machine transitions with cross-process locking (SET NX EX) and idempotency key deduplication; deployed a 9-service Docker Compose stack with Prometheus scraping (6 custom metrics) and Grafana dashboards monitoring P95/P99 latency and DLQ rates.',
+      'Engineered an agentic advisor over a 9-tool loop that traces Indian market news through sector beta to per-stock basis-point portfolio impact rather than summarizing headlines, with a rule-based conflict resolver for cases like earnings beats where the stock still drops, backed by ChromaDB RAG over live yfinance and news data.',
+      'Hardened it with input/output guardrails blocking out-of-scope and guaranteed-return language, a deterministic confidence scorer, and a RAGAS eval suite scoring 0.85 across faithfulness/relevancy/precision/recall, used to A/B two prompt versions and raise conflict-handling and actionability by 4+ points, traced through Langfuse.',
     ],
-    link: 'https://github.com/AyushTGT',
+    link: 'https://github.com/AyushTGT/Stock-Agent',
   },
   {
     num:   '02',
+    title: 'Fault-Tolerant Distributed Task Queue',
+    stack: ['Python', 'FastAPI', 'Apache Kafka', 'Redis', 'Docker', 'Prometheus', 'Grafana'],
+    bullets: [
+      'Built a task queue with at-least-once delivery, retries, full-jitter exponential backoff, automatic DLQ routing, using atomic Redis Lua transitions, cross-process locking, and idempotency keys to prevent duplicate runs.',
+      'Deployed it as a 9-service Docker Compose stack with a GitHub Actions CI/CD pipeline and Prometheus/Grafana dashboards tracking throughput, P95 < 80ms / P99 < 150ms latency, and DLQ rates across the cluster.',
+    ],
+    link: 'https://github.com/AyushTGT/Task_Queue',
+  },
+  {
+    num:   '03',
     title: 'User & Task Management System',
     stack: ['React', 'Node.js', 'MySQL', 'JWT', 'Docker', 'CI/CD', 'REST APIs'],
     bullets: [
@@ -22,7 +32,7 @@ const PROJECTS = [
     link: 'https://github.com/AyushTGT',
   },
   {
-    num:   '03',
+    num:   '04',
     title: 'Adaptive Traffic Signal Control via RL',
     stack: ['Python', 'Reinforcement Learning', 'SUMO', 'TRACI', 'OpenStreetMap'],
     bullets: [
@@ -78,6 +88,15 @@ export default function Projects() {
               <ul className="project-bullets">
                 {p.bullets.map((b, j) => <li key={j}>{b}</li>)}
               </ul>
+              {p.link && (
+                <a
+                  href={p.link}
+                  target="_blank" rel="noopener noreferrer"
+                  className="project-link"
+                >
+                  ⬡ VIEW ON GITHUB
+                </a>
+              )}
             </div>
           ))}
         </div>

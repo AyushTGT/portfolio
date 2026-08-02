@@ -21,17 +21,22 @@ const TECH = [
   {
     title: '▸ BACKEND',
     color: 'purple',
-    tags: ['FastAPI', 'Laravel', 'REST APIs', 'MySQL', 'Elasticsearch'],
+    tags: ['FastAPI', 'Laravel', 'REST API Design', 'Microservices', 'MySQL', 'PostgreSQL', 'Elasticsearch', 'WebSocket'],
   },
   {
     title: '▸ INFRA & DEVOPS',
     color: 'green',
-    tags: ['Docker', 'Apache Kafka', 'Redis', 'Prometheus', 'Grafana'],
+    tags: ['Docker', 'Apache Kafka', 'Redis', 'AWS (S3)', 'Linux', 'CI/CD (GitHub Actions)', 'Prometheus', 'Grafana'],
   },
   {
-    title: '▸ TOOLS',
+    title: '▸ AI / LLM SYSTEMS',
+    color: 'pink',
+    tags: ['LangGraph', 'Google ADK', 'LiteLLM', 'OpenAI API', 'RAG', 'ChromaDB', 'RAGAS', 'Langfuse'],
+  },
+  {
+    title: '▸ TOOLS & PRACTICES',
     color: 'amber',
-    tags: ['Git', 'Docker Compose', 'cron jobs'],
+    tags: ['Git', 'Docker Compose', 'cron jobs', 'Unit Testing (Pytest)', 'System Design', 'OOP', 'Design Patterns', 'Agile/Scrum', 'Code Review'],
   },
 ]
 

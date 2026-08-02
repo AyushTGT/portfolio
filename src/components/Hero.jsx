@@ -1,9 +1,9 @@
 import { useEffect, useRef, useState } from 'react'
 
 const TITLES = [
-  'Full Stack Engineer',
-  'Competitive Programmer',
-  'Problem Solver',
+  'Software Engineer',
+  'Full Stack Developer',
+  'LLM Systems Builder',
 ]
 
 function useTyping(texts) {
@@ -117,8 +117,10 @@ export default function Hero() {
         </div>
 
         <p className="hero-summary">
-          IIT Roorkee CS alumnus and Full Stack Engineer, currently building production systems at VMock.
-          I specialise in scalable backends, clean APIs, and shipping real products — fast.
+          IIT Roorkee CS alumnus and Software Engineer with 1 year of experience building end-to-end features
+          across React/Redux frontends and Python/FastAPI backends, and shipping production multi-agent LLM
+          systems. Skilled in REST API design, microservices, MySQL, PostgreSQL, Elasticsearch, Redis, Kafka,
+          WebSockets, AWS, Docker, and CI/CD.
         </p>
 
         <div className="hero-stats">

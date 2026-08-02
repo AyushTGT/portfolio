@@ -497,6 +497,16 @@ section        { padding: 90px 0; }
   font-size: .86rem; color: var(--text-dim);
   padding: .3rem 0 .3rem 1.3rem; position: relative; line-height: 1.6;
 }
+
+.project-link {
+  display: inline-flex; align-items: center; gap: .35rem;
+  margin-top: 1.2rem;
+  font-family: var(--mono); font-size: .68rem; letter-spacing: .08em;
+  color: var(--cyan); text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color .25s, color .25s;
+}
+.project-link:hover { color: var(--purple); border-color: currentColor; }
 .project-bullets li::before { content: '▸'; position: absolute; left: 0; color: var(--cyan); }
 
 /* ── EDUCATION ───────────────────────────────── */

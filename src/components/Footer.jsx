@@ -9,7 +9,7 @@ export default function Footer() {
           <a href="tel:+917319295548">PHONE</a>
         </div>
         <p className="footer-copy">
-          AYUSH.TOMAR © 2025 — BUILT WITH REACT
+          AYUSH.TOMAR © 2026 — BUILT WITH REACT
         </p>
       </div>
     </footer>
